@@ -1,0 +1,1 @@
+1) The target image should be visible in the screen currently for the tool to identify the image. image in the hidden window or background window will not be found.
