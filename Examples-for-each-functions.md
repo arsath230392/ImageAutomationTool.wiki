@@ -11,3 +11,6 @@ BasicOperations.sendComboKeys("E:\\workspace\\GIT\\ImageAutomationTool\\ImageAut
 **param 3:** offsetX. this parameter allows you to target a location nearby to the input image. The reason being a text box is identified using its label. so we use the label as a reference and say for example 300 pixels to the right of the label the text box is present. it can also have -300, which implies the text box is to the left of the label.
 **param 4:** offsetY. this parameter is similar to  offsetX. it can target the region above and below the input image.
 **param 5 and 6:** the combination key operations to be performed.
+
+
+**Other functions have similar parameters. The parameter description of each method is available as comment in the 'BasicOperations' class file.**
