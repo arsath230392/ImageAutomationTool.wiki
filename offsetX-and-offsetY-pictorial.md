@@ -1,0 +1,1 @@
+![](https://github.com/arsath230392/ImageAutomationTool/blob/master/ImageAutomationTool/Wiki%20Images/Offset.png)
