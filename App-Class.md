@@ -1,0 +1,1 @@
+The App class allows you to open and close an executable file like chrome, Mspaint etc.. 
